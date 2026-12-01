@@ -1,0 +1,227 @@
+Wishy-Wishy AO3 inset windows — asset credits
+================================================
+Do NOT put this text, source URLs, or license lines on the game windows.
+Recorded in this file only. Do not paste credits or comments into the AO3 Work Skin or chapter HTML.
+
+1) ww-stars-tile.png
+   Original semi-transparent star / sparkle pattern for this prototype.
+   Used as a repeating tint on the window and the Wishy-Wishy header.
+   Not a third-party stock sheet.
+
+2) ww-ga2d-wish.png, ww-ga2d-play.png, ww-ga2d-talk.png
+   Derived from “Free Candy Buttons” by pzUH / Game Art 2D
+   https://www.gameart2d.com/free-candy-buttons.html
+   also https://opengameart.org/content/candy-button-pack
+   License: CC0 1.0
+   Changes: blank long “Text” buttons used as CSS backgrounds;
+   pink kept for WISH / YES PLEASE!; hue-shifted to purple for
+   PLAY / NO THANKS!; official orange-gold bar used for TALK.
+   The earlier hand-drawn irregular candies (ww-candy-*.png) stay
+   in the pack but are not used on the V0.3 windows.
+
+
+3) ww-gem-heart-pink.png, ww-gem-heart-gold.png
+   Original faceted heart drawings for this prototype (not third-party stock).
+   Pink hearts sit in a matching pair on both sides of the Wishy-Wishy title.
+   Pink and gold hearts remain beside TICKLE TIME.
+   The pink title gem’s outer silhouette was recut to follow “Low Poly Heart”
+   by Lazur (Openclipart, CC0 1.0, https://openclipart.org/detail/226895/low-poly-heart);
+   shape reference only — rose-cut interior, sparkles and colors stay original.
+   The outline was later simplified to 12 large symmetric cuts (not the denser low-poly mesh).
+   The gold twin is unchanged.
+
+4) ww-diamonds-scatter.png, ww-head-scatter.png, ww-try-frame.png
+   Derived from “diamonds” by cactus_cowboy
+   https://openclipart.org/detail/293755/diamonds
+   License: CC0 1.0
+   Changes: background already removed in the project copy; scaled;
+   individual stones stamped into a header scatter (kept in the pack, no
+   longer used on the window background) and a narrow try-box frame.
+   Use now: narrow border around “Wanna give it a try?” only —
+   never as a fill behind the words, and never as the Wishy-Wishy backdrop.
+
+5) ww-gem-diamond-*.png, ww-gem-hexagon-*.png, ww-gem-pear-*.png,
+   ww-gem-crystal-*.png, ww-gem-octagon-*.png,
+   ww-gem-firestorm-heart-*.png
+   Derived from “gems” by firestorm200
+   https://openclipart.org/detail/270047/gems
+   License: CC0 1.0
+   Changes: individual stickers cropped and resized from the official sheet.
+   Kept in the pack but not used on V0.2 windows (title gems are the
+   matching hearts instead).
+
+6) ww-art-placeholder.png
+   Earlier bottle sketch. Not used in V0.2; the stage is a text placeholder
+   until character art exists.
+
+Not used in this pack:
+- The user’s two reference screenshots (scatter / GEM SET stock UI).
+- Wikimedia flatback / strass photographs (CC BY-SA attribution would have
+  to travel with the windows).
+- Cethiel OpenGameArt packs (wrong style).
+
+7) ww-podium.png
+   Original circular stage (purple top, gold rim and thickness) for the
+   meet window, drawn for this prototype.
+   The nested badge on the front of the gold rim is an original
+   drawing for this prototype: a gold star over a slightly larger,
+   rotated pink star, with a light cream stroke (no dark outline).
+   Two short, narrow pink satin swallow-cut tails hang under
+   the star, each with a beige stripe down the center (no bow
+   loops, thin cream stroke, no dark outline), original to this
+   prototype, not taken from a stock ribbon-star asset.
+   “Cartoon gold star” (OpenClipart / FreeSVG.org, CC0 1.0,
+   https://freesvg.org/cartoon-gold-star) was used only as a style
+   reference for the star’s banded fill and highlight, not pasted
+   or traced.
+   Pink vanity-style bulbs along the rim were drawn for this prototype;
+   lighting arrangement referenced from a public-domain vanity-mirror
+   vector (Pixabay “mirror lights backstage”), recolored to pink, not
+   used as a pasted frame.
+   Small stars and hearts around the stage are original.
+
+   The left boxes use original corner ornaments drawn for this
+   prototype (ww-relief-g-*.png on the stats box: gold L-corners with
+   pink stars; ww-relief-p-*.png on the dialog box: pink L-corners
+   with gold hearts).
+   The purple stage floor has two inset rings and a faint, semi-
+   transparent star as a surface pattern (original, not the front badge).
+
+8) The arched ASTARION nameplate above the meet-window stage is
+   original CSS for this prototype: a small rounded-rectangle
+   gold-relief plaque with an inner pink ring, a light pink fill,
+   and cream-yellow title lettering. The ornamental border
+   (ww-np-frame.png) is an original, left-right-symmetric gold
+   scrollwork relief frame drawn for this nameplate, without stars. The traveling light sheen across the name is original to this
+   nameplate and is not reused from other window decorations.
+   No third-party typeface or stock plaque was used.
+9) The small speech-bubble icon on the left of the YOUR GENIE SAYS
+   label (ww-says-icon.png) is an original drawing for this prototype:
+   a more-circular pink-purple gel bubble with a continuous tail and
+   no outline. “Speach-8” (Openclipart, CC0 1.0,
+   https://openclipart.org/detail/78763/speach8) was used only as a
+   style reference for the glossy highlight and connected tail, not
+   pasted or traced from the four-up sheet.
+
+10) The dialogue main card is styled in CSS as a pink ruled stationery
+    page with a thin border and no floral ornaments. “Fancy Writing Paper
+    Template” (Openclipart, CC0 1.0,
+    https://openclipart.org/detail/196064/fancy-writing-paper-template)
+    was used only as a structure and color reference, not pasted.
+
+11) The small plastic heart to the left of the LOVE POINTS label
+    (ww-lp-gem-pink.png) is an original thick-faceted drawing for
+    this row, not a reuse of the title or TICKLE TIME heart assets.
+
+12) V0.5 title: exact typography rendered with system Trebuchet MS Bold. Original breathing glow, APNG and static PNG. No font file distributed.
+
+V0.5 supersedes older usage notes: the title-heart pair appears only in Wishy-Wishy brand headings; TICKLE TIME has no heart images. The nameplate CSS sheen was removed.
+
+V0.6: procedural transparent APNG light overlays and exact typographic wordmarks added. Existing rhinestone and nameplate artwork preserved. No fonts redistributed.
+
+V0.7: original rhinestone PNG reused without modification through CSS border slicing. Procedural APNG stage stars and fixed-ratio border sparkles added.
+
+V0.8 source material:
+Round Diamond Gem Top View Grayscale, FreeSVG / OpenClipart, SVG ID 133332.
+Source: https://freesvg.org/round-diamond-gem-top-view-grayscale
+Downloaded PNG: https://freesvg.org/img/Diamond-Gem.png
+License stated by source: CC0 / Public Domain.
+Original transparent PNG copied unchanged to ww-rhinestone-round.png. UI uses evenly spaced repetitions, fixed dimensions and CSS contrast/brightness adjustment.
+ww-frosted-glitter.svg is a new procedural micro-glitter texture; PNG is its raster export.
+MIX 'N' MATCH! animation re-rendered from typography with balanced top/bottom canvas margins.
+UI serves a 64 x 64 downsampled copy (ww-rhinestone-round-64.png) to keep tiny gems smooth. The original download is retained unchanged.
+
+V0.9: ww-crushed-crystal-frame.png is a newly AI-generated transparent asset made with the built-in image generation tool. It replaces the downloaded round gemstone in the active branch frame. Original generated PNG is preserved unchanged. Prompt stored in 碎钻素材制作说明.txt. Existing frost-glitter and animated overlays retained.
+
+V0.9 promotional window (Chapter 1 inset):
+13) ww-promo-relief-frame.png
+    Original nine-slice patterned-relief window chrome generated for this
+    prototype: carved gold and pink-cream moldings, lace scallops, gold
+    filigree scrolls, and rhinestone inlay on all four edges. Corner
+    settings use the existing original ww-gem-heart-pink (with the
+    existing gold heart as a backing plate) and mid-edge diamonds from
+    the already-credited firestorm200 gem stickers. Rhinestone accents
+    use the existing ww-rhinestone-round (CC0 source recorded under
+    V0.8). No Sue / iBravo bitmaps were copied.
+
+14) ww-promo-cameo.png
+    Original oval gold-and-pink jewel cameo plate drawn for the promo
+    portrait, not a reuse of the meet-window podium. Rhinestone rim
+    uses ww-rhinestone-round; the small top heart is ww-gem-heart-pink.
+
+15) ww-promo-slogan-shimmer.png (and -static)
+    Original looping transparent shine and sparkle overlay for the
+    promotional slogan. No lettering is baked into the image.
+    Existing title-breathe, mix-shimmer, border-twinkle, unlock-sparkles,
+    points-shimmer and stage-twinkle overlays are reused where they fit.
+
+16) ww-promo-title-plate.png
+    Original scalloped pink-and-gold beaded title ribbon with rose end-caps,
+    drawn for the promotional window. Not a reuse or recolor of the meet
+    nameplate (ww-np-frame).
+
+17) ww-promo-sell-frame.png
+    Original ticket-notch lavender frame with dashed gold stitch and corner
+    roses, drawn for the promotional selling line. Not a reuse of the HUD
+    L-corner reliefs or the try-frame.
+
+18) ww-promo-slogan-frame.png
+    Original rose-gold beaded molding frame with corner roses, drawn for the
+    promotional slogan. Not a reuse or crop of the choice-window crushed-
+    crystal frame.
+
+19) ww-promo-pitch-frame.png
+    Original soft scalloped cream and dusty-rose card frame with corner
+    curls, drawn for the promotional pitch. Not a reuse of the gold L-corners.
+
+20) ww-promo-gem-rose.png, ww-promo-gem-citron.png
+    Original flower-cabochon jewels drawn for the promotional selling line.
+    Not a reuse or recolor of ww-gem-diamond-*.
+
+21) ww-promo-field.png
+    Original seamless blush field tile with plus-glints, drawn for the
+    promotional window. Not a reuse of ww-stars-tile or ww-frosted-glitter.
+
+22) ww-promo-frame-twinkle.png, ww-promo-soft-sparkles.png,
+    ww-promo-bust-sparkles.png (and matching -static fallbacks)
+    Original modest looping sparkle overlays authored for the promotional
+    window only. The promo window no longer uses ww-border-twinkle,
+    ww-unlock-sparkles, or ww-stage-twinkle.
+
+23) ww-promo-sparkle-shoot.gif
+    Pink Glitter Shooting Star by ginzawarraich, used as small title-side
+    ornaments in the promotional window.
+    Source: https://www.glitter-graphics.com/sparkles/stars/1kPj-pink-glitter-shooting-star
+    Downloaded and hosted locally; not hotlinked.
+
+24) ww-promo-divider-stars.gif
+    pink stars divider by anabs, used as a thin rule under the
+    promotional title.
+    Source: https://www.glitter-graphics.com/dividers/misc/3mta-pink-stars
+    Downloaded and hosted locally; not hotlinked.
+
+25) ww-promo-banner-ref.gif, ww-promo-banner.png, ww-promo-banner-static.png,
+    ww-promo-banner.gif
+    User-provided pink scalloped / wavy-edged polka-dot welcome banner
+    (kawaii cloudlike shape). Credit: Glitter Graphics
+    (https://www.glitter-graphics.com/). Specific item page not identified;
+    do not invent a product URL. The reference is archived locally as
+    ww-promo-banner-ref.gif. The live promotional banner is an adaptation:
+    the baked “welcome” word and mid-field decorations were removed, the
+    scalloped dotted shell was extended so the wishes line can sit in one
+    or two lines, and tiny tree, flower, and deer ornaments were kept only
+    at the far ends, clear of the type.
+
+26) ww-promo-frost.png
+    Original soft scumble / matte grain tile drawn for the promotional
+    field’s frosted (雾面) wash. Promo-window only.
+
+27) ww-promo-px-shoot.gif, ww-promo-px-potion.gif, ww-promo-px-sparkle.gif,
+    ww-promo-px-heart.gif
+    Four small pixel GIFs (rainbow shooting star, heart potion bottle,
+    colorful 8-point sparkle, pink heart with yellow sparkles) provided
+    by the user and found on Glitter Graphics
+    (https://www.glitter-graphics.com/). Specific item pages not identified;
+    do not invent product URLs. Downloaded copies are hosted locally and
+    used as decorations around the promotional portrait; not hotlinked.
+
